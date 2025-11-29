@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Reset Password</title>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="particle"></div><div class="particle"></div><div class="particle"></div>
+
+<div class="auth-card">
+    <h2>RESET PASSWORD</h2>
+
+    <form onsubmit="resetPass(event)">
+        <input id="emailInput" type="email" placeholder="Email" required>
+        <button type="submit">Send Reset Link</button>
+    </form>
+
+    <div class="switch">
+        Back to <a href="login.html">Login</a>
+    </div>
+</div>
+
+<script src="auth.js"></script>
+</body>
+</html>
